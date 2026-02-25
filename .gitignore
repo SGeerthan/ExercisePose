@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Node modules
+node_modules/
+
+# Optional (recommended)
+__pycache__/
+*.pyc
+.env
+dist/
+build/
